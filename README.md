@@ -1,12 +1,14 @@
-# Candidate: Helly numbers for line transversals to disjoint congruent balls
+# Helly numbers for line transversals to disjoint congruent balls
 
-**MercuryOM · Candidate v0.1 · 27 December 2026 · Unverified research draft**
+**MercuryOM · Research draft v0.2 · 27 December 2026**
 
-> **候选答案，尚未通过独立审查。** 三份审查正在进行。本文未经过同行评议或 Lean 形式化，未确认优先权。请勿作为已证明定理引用。
+**Proposed exact value: $H_d=4d-4$ for all integers $d \ge 3$.** In particular, the three-dimensional threshold is eight.
+
+Three separate internal AI reviews examined the original arguments and reported no blocking gap. Lean formalization is in progress. The result has not undergone external peer review and priority is unconfirmed. [Review summary and shorter counting argument](Review.md) · [Original candidate](https://github.com/MercuryOM/helly-line-transversals-unit-balls/tree/v0.1-candidate)
+
+> **研究稿 v0.2**　上下界已通过三路内部 AI 审查。Lean 形式化进行中，尚未经过外部同行评议。
 
 Let $H_d$ be the least integer such that a finite family of pairwise disjoint congruent closed balls of positive radius in Euclidean $d$-space admits a common line transversal whenever every subfamily of at most $H_d$ balls does. No order is prescribed. The balls may not touch one another. The line may be tangent to a ball.
-
-**Proposed answer:** $H_d=4d-4$ for every integer $d \ge 3$. This predicts 8, 12 and 16 in dimensions 3, 4 and 5. Both inequalities are under review. No priority claim is made.
 
 ## Arguments in Chinese
 
@@ -28,4 +30,4 @@ python rational.py 3 4 5 6
 
 Compare stdout with [orders.log](orders.log), [eight.log](eight.log) and [rational.log](rational.log). The two three-dimensional examples use different parameters. The checks cover finite order comparisons, rational separations, deletion witnesses and selected arithmetic estimates. Missing a deleted ball with one particular line does not rule out another line through the full family. That exclusion relies on the analytic argument in Lower.md. The scripts do not prove the general theorem.
 
-AI tools contributed substantially to the proposed proofs, code and writing. This snapshot precedes independent review. All rights reserved for original contributions.
+AI tools contributed substantially to the proposed proofs, code and writing. All rights reserved for original contributions.
