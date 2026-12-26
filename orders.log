@@ -1,0 +1,2 @@
+four-label remaining: ['ABCD', 'ABDC', 'ACBD', 'BACD']
+359 nonidentity six-label classes, 5 covering >=2 deletions, 1 triple covers all, all three pairs forbidden by distance inequalities.

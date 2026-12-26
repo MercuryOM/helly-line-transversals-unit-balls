@@ -1,0 +1,9 @@
+delete A minimum remaining margin 2e-40
+delete B minimum remaining margin 2e-40
+delete 1 minimum remaining margin 2e-56
+delete 2 minimum remaining margin 2e-56
+delete 3 minimum remaining margin 2e-56
+delete 4 minimum remaining margin 2e-56
+delete 5 minimum remaining margin 2e-56
+delete 6 minimum remaining margin 2e-56
+28 strict separations, 56 strict hits, 8 strict misses, exclusion constants PASS
