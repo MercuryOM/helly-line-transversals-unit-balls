@@ -1,4 +1,30 @@
-# Helly numbers for line transversals to disjoint congruent balls
+# Exact line-transversal Helly number 4d - 4 for disjoint congruent balls, d >= 3
+
+**MercuryOM · v1.0 · Lean 4 proof**
+
+For finite families of pairwise disjoint closed balls of a common positive radius in Euclidean dimension d ≥ 3, the exact Helly number for an unoriented line meeting every ball is **4d − 4**. Tangential hits count. See HellyBalls.lean. The formal argument uses tangential motion and convex Helly for the upper bound and a mirror construction with interpolation for sharpness. It supersedes the earlier proof outline below.
+
+## Formal verification
+
+[Proof directory](Lean-v1.0/) · 40 Lean files. The Lean sources match the audited snapshot byte for byte. The Windows build helper defaults to a local package directory. For replay use Windows, elan with the pinned toolchain, Python 3 with assertions enabled, and PowerShell from this directory:
+
+    cd Lean-v1.0
+    lake update
+    lake exe cache get
+    $env:HELLY_PACKAGES = (Resolve-Path .lake/packages).Path
+    python -X utf8 -B audit.py
+
+The project audit rebuilt local modules against cached mathlib, examined theorem statements and axiom dependencies, and replayed exports with leanchecker, con-leche and con-ron. Only the standard axioms propext, Classical.choice and Quot.sound were allowed. The bundled driver does not necessarily run every independent check. The audit does not establish novelty or constitute peer review.
+
+AI systems assisted research, proof writing, implementation and checking. Original work © MercuryOM. All rights reserved. Third-party dependencies retain their own terms.
+
+---
+
+## Historical notes for the previous release
+
+The status, scripts and checksums described below refer to the earlier version only.
+
+Helly numbers for line transversals to disjoint congruent balls
 
 **MercuryOM · Research draft v0.2 · 27 December 2026**
 
