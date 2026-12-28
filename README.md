@@ -1,5 +1,7 @@
 # Exact line-transversal Helly number 4d - 4 for disjoint congruent balls, d >= 3
 
+[Ordered tests: Lean proof supplement](H03/). For d ≥ 3, when all local tests use the same prescribed order, the sharp threshold is 2d − 1 whether or not the final transversal must respect that order. These are two specializations of one formal theorem. Run H03/run.py from the H03 directory to check both. The frozen supplement retains its original review labels. This update concerns verification, with no claim of priority or external peer review. The original unordered result and its verification instructions follow.
+
 **MercuryOM · v1.0 · Lean 4 proof**
 
 For finite families of pairwise disjoint closed balls of a common positive radius in Euclidean dimension d ≥ 3, the exact Helly number for an unoriented line meeting every ball is **4d − 4**. Tangential hits count. See HellyBalls.lean. The formal argument uses tangential motion and convex Helly for the upper bound and a mirror construction with interpolation for sharpness. It supersedes the earlier proof outline below.
